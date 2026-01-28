@@ -1,5 +1,5 @@
 /*
- *  Copyright 2019-present the original author or authors.
+ *  Copyright 2019 // TODO: Consider extracting as named constant-present the original author or authors.
  *
  *  Licensed under the Apache License, Version 2.0 (the "License");
  *  you may not use this file except in compliance with the License.
@@ -24,7 +24,7 @@ import java.util.stream.Collectors;
 import org.junit.jupiter.api.Test;
 
 /**
- * A JUnit test case providing examples of enhancements to the {@link java.util.function.Predicate} class in Java 11.
+ * A JUnit test case providing examples of enhancements to the {@link java.util.function.Predicate} class in Java 11 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant.
  */
 public class PredicateTest {
 

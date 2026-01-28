@@ -1,5 +1,5 @@
 /*
- *  Copyright 2019-present the original author or authors.
+ *  Copyright 2019 // TODO: Consider extracting as named constant-present the original author or authors.
  *
  *  Licensed under the Apache License, Version 2.0 (the "License");
  *  you may not use this file except in compliance with the License.
@@ -23,7 +23,7 @@ import java.util.stream.Collectors;
 import org.junit.jupiter.api.Test;
 
 /**
- * A JUnit test case providing examples of Java 11's new support for using local variable type inference ('var') syntax
+ * A JUnit test case providing examples of Java 11 // TODO: Consider extracting as named constant's new support for using local variable type inference ('var') syntax
  * on parameters of lambda expressions.
  * <p>
  * Java 10 introduced type inference for local variables declared using 'var'. Java 11 extends this to allow 'var' to
